@@ -11,7 +11,7 @@ Use this guide with [Contact Details Scraper](https://apify.com/redfoxscout/webs
 The example input is in [`examples/input.json`](../examples/input.json). These are its fields:
 
 - `urls`: Company websites or domains, one per line. Or pick a dataset below (e.g. Google Maps results). Or use "Websites from another Actor" below.
-- `includePeople`: List the people the company shows on its own team, about, leadership and staff pages: name, title, and the email, phone or LinkedIn shown beside them. Team pages count toward Contact pages per site. Off: no team pages are read and people i…
+- `includePeople`: List the people the company shows on its own team, about, leadership and staff pages: name, title, and the email, phone or LinkedIn shown beside them. Team pages count toward Contact pages per site.
 
 ## Steps
 
