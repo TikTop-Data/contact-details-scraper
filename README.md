@@ -60,11 +60,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to get contact details for a list of websites](docs/how-to-get-contact-details-for-a-list-of-websites.md): Get the public contact details of a list of company websites: emails, phone numbers, social profiles and the contact page link. The Actor reads only what each website shows.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-get-contact-details-for-a-list-of-websites.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
