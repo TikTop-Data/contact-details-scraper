@@ -26,7 +26,8 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
     "kyokocoffee.com",
     "terriblelovecoffee.com",
     "joscoffee.com"
-  ]
+  ],
+  "includePeople": false
 }
 ```
 
@@ -36,7 +37,7 @@ Three rows from a real run of the Actor. The full output has more fields; see `e
 curl -X POST "https://api.apify.com/v2/acts/redfoxscout~website-contact-extractor/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"urls": ["kyokocoffee.com", "terriblelovecoffee.com", "joscoffee.com"]}'
+  -d '{"urls": ["kyokocoffee.com", "terriblelovecoffee.com", "joscoffee.com"], "includePeople": false}'
 ```
 
 The call waits for the run to finish and returns the rows as JSON. For long runs start the Actor with `/runs` instead and read the dataset afterwards.
