@@ -1,0 +1,278 @@
+[
+  {
+    "inputUrl": "terriblelovecoffee.com",
+    "url": "https://www.terriblelovecoffee.com/",
+    "domain": "terriblelovecoffee.com",
+    "httpStatus": 200,
+    "companyName": "Terrible Love Coffee",
+    "primaryEmail": "info@terriblelovecoffee.com",
+    "emails": [
+      "info@terriblelovecoffee.com"
+    ],
+    "emailCount": 1,
+    "emailsChecked": [
+      {
+        "email": "info@terriblelovecoffee.com",
+        "type": "general",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.terriblelovecoffee.com/"
+      }
+    ],
+    "emailSources": {
+      "info@terriblelovecoffee.com": "https://www.terriblelovecoffee.com/"
+    },
+    "primaryPhone": null,
+    "phones": [],
+    "primaryPhoneE164": null,
+    "phonesE164": [],
+    "address": null,
+    "linkedin": null,
+    "facebook": null,
+    "instagram": null,
+    "x": null,
+    "youtube": null,
+    "tiktok": null,
+    "github": null,
+    "pinterest": null,
+    "threads": null,
+    "whatsapp": null,
+    "telegram": null,
+    "discord": null,
+    "reddit": null,
+    "medium": null,
+    "snapchat": null,
+    "spotify": null,
+    "twitch": null,
+    "socialProfiles": {},
+    "contactPageUrl": null,
+    "pagesChecked": 1,
+    "socialCount": 0,
+    "careersPageUrl": null,
+    "aboutPageUrl": null,
+    "pricingPageUrl": null,
+    "blogUrl": null,
+    "faviconUrl": "https://images.squarespace-cdn.com/content/v1/6797cf394bf69430a855700f/8396e10a-db2c-4007-ad6b-cb22702a7407/favicon.ico?format=100w",
+    "ogImage": "http://static1.squarespace.com/static/6797cf394bf69430a855700f/t/67d0ea873345b640db38c8a0/1741744784380/TL_newLogo-bluepinkseo.png?format=1500w",
+    "checkedAt": "2026-12-09T16:04:51.938Z"
+  },
+  {
+    "inputUrl": "kyokocoffee.com",
+    "url": "https://kyokocoffee.com/",
+    "domain": "kyokocoffee.com",
+    "httpStatus": 200,
+    "companyName": "Kyoko Coffee",
+    "primaryEmail": "info@kyokocoffee.com",
+    "emails": [
+      "info@kyokocoffee.com"
+    ],
+    "emailCount": 1,
+    "emailsChecked": [
+      {
+        "email": "info@kyokocoffee.com",
+        "type": "general",
+        "mx": "valid-mx",
+        "sourceUrl": "https://kyokocoffee.com/"
+      }
+    ],
+    "emailSources": {
+      "info@kyokocoffee.com": "https://kyokocoffee.com/"
+    },
+    "primaryPhone": "(512) 387-1373",
+    "phones": [
+      "(512) 387-1373",
+      "+1-512-387-0131",
+      "512.387.0131"
+    ],
+    "primaryPhoneE164": "+15123871373",
+    "phonesE164": [
+      "+15123871373",
+      "+15123870131"
+    ],
+    "address": "6401 Airport Boulevard Austin, TX, 78752 United States",
+    "linkedin": null,
+    "facebook": null,
+    "instagram": "https://www.instagram.com/kyoko.coffee",
+    "x": null,
+    "youtube": null,
+    "tiktok": null,
+    "github": null,
+    "pinterest": null,
+    "threads": null,
+    "whatsapp": null,
+    "telegram": null,
+    "discord": null,
+    "reddit": null,
+    "medium": null,
+    "snapchat": null,
+    "spotify": null,
+    "twitch": null,
+    "socialProfiles": {
+      "instagram": "https://www.instagram.com/kyoko.coffee"
+    },
+    "contactPageUrl": "https://kyokocoffee.com/about",
+    "pagesChecked": 2,
+    "socialCount": 1,
+    "careersPageUrl": null,
+    "aboutPageUrl": "https://kyokocoffee.com/about",
+    "pricingPageUrl": null,
+    "blogUrl": null,
+    "faviconUrl": "https://assets.squarespace.com/universal/default-favicon.ico",
+    "ogImage": "http://static1.squarespace.com/static/6670e08303c8a766be7927b0/t/66a7d91df5ca2038acaecd8e/1722276127602/Kyoko-Coffee-Logo.png?format=1500w",
+    "checkedAt": "2026-12-09T16:04:52.288Z"
+  },
+  {
+    "inputUrl": "joscoffee.com",
+    "url": "https://www.joscoffee.com/",
+    "domain": "joscoffee.com",
+    "httpStatus": 200,
+    "companyName": "Jo's Coffee",
+    "primaryEmail": "info@joscoffee.com",
+    "emails": [
+      "info@joscoffee.com",
+      "southcongress@joscoffee.com",
+      "bunkhouse@m18pr.com",
+      "catering@joscoffeetx.com",
+      "downtown@joscoffeetx.com",
+      "dream@brndhouse.com",
+      "houstonheights@joscoffeetx.com",
+      "joscoffeenashville@dreamhotels.com",
+      "lavaca@joscoffeetx.com",
+      "redriver@joscoffeetx.com",
+      "southaustin@joscoffeetx.com",
+      "symphony@joscoffeetx.com",
+      "westcampus@joscoffeetx.com"
+    ],
+    "emailCount": 13,
+    "emailsChecked": [
+      {
+        "email": "info@joscoffee.com",
+        "type": "general",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "southcongress@joscoffee.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "bunkhouse@m18pr.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "catering@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "downtown@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "dream@brndhouse.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "houstonheights@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "joscoffeenashville@dreamhotels.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "lavaca@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "redriver@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "southaustin@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "symphony@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      },
+      {
+        "email": "westcampus@joscoffeetx.com",
+        "type": "other",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.joscoffee.com/contact"
+      }
+    ],
+    "emailSources": {
+      "info@joscoffee.com": "https://www.joscoffee.com/contact",
+      "southcongress@joscoffee.com": "https://www.joscoffee.com/contact",
+      "bunkhouse@m18pr.com": "https://www.joscoffee.com/contact",
+      "catering@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "downtown@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "dream@brndhouse.com": "https://www.joscoffee.com/contact",
+      "houstonheights@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "joscoffeenashville@dreamhotels.com": "https://www.joscoffee.com/contact",
+      "lavaca@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "redriver@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "southaustin@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "symphony@joscoffeetx.com": "https://www.joscoffee.com/contact",
+      "westcampus@joscoffeetx.com": "https://www.joscoffee.com/contact"
+    },
+    "primaryPhone": null,
+    "phones": [],
+    "primaryPhoneE164": null,
+    "phonesE164": [],
+    "address": null,
+    "linkedin": null,
+    "facebook": "https://www.facebook.com/joscoffee",
+    "instagram": "https://www.instagram.com/joscoffee",
+    "x": null,
+    "youtube": null,
+    "tiktok": null,
+    "github": null,
+    "pinterest": null,
+    "threads": null,
+    "whatsapp": null,
+    "telegram": null,
+    "discord": null,
+    "reddit": null,
+    "medium": null,
+    "snapchat": null,
+    "spotify": null,
+    "twitch": null,
+    "socialProfiles": {
+      "facebook": "https://www.facebook.com/joscoffee",
+      "instagram": "https://www.instagram.com/joscoffee"
+    },
+    "contactPageUrl": "https://www.joscoffee.com/contact",
+    "pagesChecked": 5,
+    "socialCount": 2,
+    "careersPageUrl": null,
+    "aboutPageUrl": "https://www.joscoffee.com/about",
+    "pricingPageUrl": null,
+    "blogUrl": null,
+    "faviconUrl": "https://images.squarespace-cdn.com/content/v1/65ef5bfada78e26408832f91/10ae9743-3e2e-47da-981f-d35fa8122f50/favicon.ico?format=100w",
+    "ogImage": "http://static1.squarespace.com/static/65ef5bfada78e26408832f91/t/6a074aa4d8cf1e52a3e2fce4/1778862756127/Jos-Logo-Shadow-RGB.png?format=1500w",
+    "checkedAt": "2026-12-09T16:04:52.953Z"
+  }
+]
