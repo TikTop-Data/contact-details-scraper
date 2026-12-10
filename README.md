@@ -4,7 +4,7 @@ Contact Details Scraper is an Apify Actor that returns emails, phones and social
 
 **Price: $1.50 per 1,000 websites.** Optional extras cost per website, only when the check returns data: tech stack $1.00 per 1,000, Shopify check $1.00 per 1,000, email security $0.50 per 1,000. Sites that fail to load or block the visit are free. Apify's free plan ($5 monthly credit) covers about 3,300 websites a month without extras.
 
-The Actor runs on Apify: [Contact Details Scraper on the Apify Store](https://apify.com/redfoxscout/website-contact-extractor). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [Contact Details Scraper on the Apify Store](https://apify.com/redfoxscout/website-contact-extractor). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [contact-emails-checked-one-row-per-company](https://apify.com/redfoxscout/website-contact-extractor/examples/contact-emails-checked-one-row-per-company).
 
 ## Sample rows
 
